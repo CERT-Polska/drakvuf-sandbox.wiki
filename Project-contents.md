@@ -12,6 +12,7 @@ The system core package `drakcore*.deb` consists of the following services:
 * `drak-web` - web interface that allows user to interact with the sandbox
 * `drak-system` - internal task management system, using for dispatching jobs between workers
 * `drak-minio` - builtin object storage on which analysis results are stored
+* `drak-postprocess` - responsible for processing raw analysis logs into more usable form
 
 ### Sandbox Worker
 
